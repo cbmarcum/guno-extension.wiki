@@ -1,7 +1,7 @@
 ////
 format AsciiDoc
 ////
-= Welcom to the GUNO Extension Wiki !!!
+= Welcome to the GUNO Extension Wiki !!!
 
 == Introduction
 This is an Apache Groovy language extension of the Java UNO API's. The artifact of this extension is a Java jar file that when used in a Groovy script or class adds convenience methods to the regular Java UNO API's.
